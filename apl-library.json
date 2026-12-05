@@ -1,0 +1,20 @@
+{
+  "name": "labmaze",
+  "package": "labmaze",
+  "version": "1.0.0",
+  "title": "مكتبة labmaze — مكتبة labmaze للغة APL للغة APL",
+  "description": "مكتبة labmaze للغة APL. كلمات عربية للغة APL تلف حزمة labmaze.",
+  "entry": "labmaze_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "labmaze"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "labmaze"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-labmaze"
+}
