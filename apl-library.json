@@ -3,7 +3,7 @@
  "package": "labmaze",
  "version": "1.0.0",
  "title": "مكتبة labmaze للغة APL",
- "description": "مكتبة labmaze للغة APL. كلمات عربية للغة APL تلف حزمة labmaze.",
+ "description": "توليد متاهات نصية لبيئات التعلّم بأسماء عربية: إعادة التوليد وأصولها.",
  "entry": "labmaze_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
